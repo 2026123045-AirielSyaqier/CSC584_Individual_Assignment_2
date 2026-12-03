@@ -1,60 +1,29 @@
-\# CSC584 Individual Assignment 2 - Student Profile Management System
+# CSC584 Individual Assignment 2 - Profile Management System
 
+**Name:** Airiel Syaqier  
+**Student ID:** 2026123045  
 
+## About This Project
+This is my Individual Assignment 2 for CSC584, upgraded from my Assignment 1 profile app. Instead of only displaying input temporarily, this version connects to a Java DB database (`StudentProfilesDB`) using JDBC so student profiles can be saved, viewed, searched, updated, and deleted. It is built with HTML, CSS, Java Servlet, JavaBean (`ProfileBean`), and JSP following the MVC structure.
 
-\## Student Information
+## Features
+- **Add Profile (`index.html` & `profile.jsp`)** – Fill in student details through the form, save them into the database, and view the saved profile page.
+- **View All Profiles (`viewProfiles.jsp`)** – Displays all student records stored in the database in a table.
+- **Search Profile** – Search for students using their Student ID or Name.
+- **Edit Profile (`editProfile.jsp`)** – Update existing student details and save changes to the database.
+- **Delete Profile** – Remove a student record from the database.
+- **Filter Profiles** – Filter the profile list by Programme or Hobbies.
 
-\- \*\*Student Name\*\*: Airiel Syaqier
+## Screenshots
 
-\- \*\*Student ID\*\*: 2026123045
+### 1. Add Profile Form
+![Add Profile Form](screenshots/form-input.png)
 
+### 2. Saved Profile Page
+![Saved Profile Page](screenshots/profile-saved.png)
 
+### 3. View, Search & Filter Profiles
+![View Profiles Page](screenshots/view-profiles.png)
 
-\## Project Description
-
-A Java EE Web Application built using the MVC (Model-View-Controller) architecture with HTML5, CSS3, Java Servlet, JavaBean, JDBC, and JSP. Extending Assignment 1, this system stores and manages student profile records in a relational database (`StudentProfilesDB`).
-
-
-
-\## List of Implemented Features
-
-1\. \*\*Create Profile\*\*: Captures student details via HTML form (`index.html`), maps data to `ProfileBean`, inserts into `StudentProfilesDB` via JDBC, and displays confirmation on `profile.jsp`.
-
-2\. \*\*View All Profiles\*\*: Retrieves and displays all stored student profiles in a structured table (`viewProfiles.jsp`).
-
-3\. \*\*Search Profile (Option A)\*\*: Searches records by Student ID or Name.
-
-4\. \*\*Edit Profile (Option B)\*\*: Loads existing profile data into `editProfile.jsp` and updates the database record.
-
-5\. \*\*Delete Profile (Option C)\*\*: Removes selected student records with a confirmation prompt.
-
-6\. \*\*Filter Profiles (Option D)\*\*: Filters profiles by Programme and Hobbies.
-
-
-
-\## Application Screenshots
-
-
-
-\### 1. Profile Registration Form (`index.html`)
-
-!\[Form Input Page](screenshots/form-input.png)
-
-
-
-\### 2. Saved Profile Confirmation (`profile.jsp`)
-
-!\[Saved Profile Page](screenshots/profile-saved.png)
-
-
-
-\### 3. View, Search \& Filter Profiles (`viewProfiles.jsp`)
-
-!\[View Profiles Page](screenshots/view-profiles.png)
-
-
-
-\### 4. Edit Profile (`editProfile.jsp`)
-
-!\[Edit Profile Page](screenshots/edit-profile.png)
-
+### 4. Edit Profile Page
+![Edit Profile Page](screenshots/edit-profile.png)
